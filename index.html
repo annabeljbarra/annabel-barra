@@ -8,7 +8,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta name="robots" content="index, follow">
-<meta name="version" content="v111-9-janvier">
+<meta name="version" content="v112-affiche">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="canonical" href="https://annabel-barra.com/">
 <link rel="alternate" hreflang="fr" href="https://annabel-barra.com/">
@@ -2263,7 +2263,7 @@
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "inLanguage": "fr",
       "maximumAttendeeCapacity": 12,
-      "image": "https://annabel-barra.com/img/constellation-pieds.webp",
+      "image": "https://annabel-barra.com/img/affiche-9-janvier.webp",
       "url": "https://annabel-barra.com/#actu",
       "organizer": {"@id": "https://annabel-barra.com/#annabel"},
       "performer": {"@id": "https://annabel-barra.com/#annabel"},
@@ -2360,6 +2360,16 @@
   /* Fin de « Mon éthique » : 144 px de vide entre la dernière phrase
      et la section suivante. */
   #ethique { padding-bottom: 2.5rem !important; }
+</style>
+<style>
+  /* ── V112 · l'affiche pleine largeur ──
+     Le bloc « à la une » tenait sur deux colonnes, l'image à gauche.
+     L'affiche du 9 janvier est un bandeau large : dans une demi-colonne,
+     on ne lirait plus son texte. Elle passe donc au-dessus, sur toute la
+     largeur, et le corps du bloc se lit dessous. */
+  #actu .actu-grid { grid-template-columns: 1fr !important; gap: 2.5rem !important; }
+  #actu .actu-visuel { max-width: none !important; margin: 0 !important; }
+  #actu .actu-corps { max-width: 760px; margin: 0 auto; }
 </style>
 </head>
 <body>
@@ -2785,7 +2795,7 @@
     <h2 class="s-title">La prochaine <em>constellation</em>.</h2>
     <div class="actu-grid">
       <figure class="actu-visuel">
-        <img src="img/constellation-pieds.webp" alt="Un atelier de constellation : des participants debout, pieds nus sur un tapis." width="1024" height="768" loading="lazy" decoding="async">
+        <img src="img/affiche-9-janvier.webp" alt="Affiche : constellations systémiques le samedi 9 janvier, de 14h30 à 18h30, à Beaumes-de-Venise, dans une maison semi-troglodyte en pleine nature. 12 places maximum, inscription par WhatsApp au 06 27 41 45 78." width="1600" height="838" loading="lazy" decoding="async">
       </figure>
       <div class="actu-corps">
         <span class="actu-badge">Samedi 9 janvier 2027</span>
